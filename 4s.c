@@ -12,7 +12,7 @@ int main() {
     server_fd = socket(AF_INET, SOCK_STREAM, 0);
     
     server_addr.sin_family = AF_INET;
-    server_addr.sin_port = htons(8080);
+    server_addr.sin_port = htons(8081);
     server_addr.sin_addr.s_addr = INADDR_ANY;
 
     bind(server_fd, (struct sockaddr*)&server_addr, sizeof(server_addr));

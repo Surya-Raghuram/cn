@@ -23,7 +23,7 @@ int main() {
     if (strcmp(buffer, "1") == 0 || strcmp(buffer, "2") == 0 || strcmp(buffer, "3") == 0) {
         sprintf(response, "Vote recorded for Candidate %s", buffer);
     } else strcpy(response, "Invalid vote");
-    
+    printf("Received vote for candidate %s\n", buffer);
     sendto(sockfd, response, strlen(response) + 1, 0, (struct sockaddr*)&client_addr, addr_len);
     
     close(sockfd);
